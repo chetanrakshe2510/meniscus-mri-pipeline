@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Datasets & Outputs
+data/
+outputs/
+debug_*/
+rois_*/
+reports_*/
+
+# Models & Artifacts
+*.keras
+*.h5
+*.joblib
+*.csv
+*.png
+*.jpg
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
